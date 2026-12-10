@@ -1,0 +1,7 @@
+# Copy to tailkeep.local.toml. Relative paths are resolved from this file.
+[paths]
+home = "~/.cache/tailkeep"
+model_cache = "~/.cache/tailkeep/models"
+dataset_cache = "~/.cache/tailkeep/datasets"
+images = "~/.cache/tailkeep/images"
+runs = "~/.cache/tailkeep/runs"

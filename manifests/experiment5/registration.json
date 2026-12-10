@@ -1,0 +1,26 @@
+{
+  "public_projection": true,
+  "note": "Reduced copy of the original record. Source hashes refer to the original scripts.",
+  "protocol": {
+    "cohort_sha256": "42960c14e4a4f1b8e31958036ef9319d68972a63dcb696959d297f05fa90363c",
+    "reference_results_sha256": "6d602b98b42ae7fa13857046ca53133fb7e26cb4b7fb07a1b746b9029849200c",
+    "source_sha256": "091b3a8a7c80e5ec0572ae0f802fee382247423f3ca6174fc34b3a0a190843b2",
+    "fast_helper_sha256": "9d2ccf00d7f91c8b7b97778ffaab66964a06ed8f450c94f1bb0833666cf9f16b",
+    "control_pages": 3,
+    "blocks": [
+      16,
+      32,
+      64
+    ],
+    "pool_multiplier": 4,
+    "warm_repeats": 3,
+    "mode": "all",
+    "selection_dtype": "float32",
+    "full_space": 512,
+    "timing": "One warmup + repeated synchronized feature formation and GPU selector. Includes G formation, Metal pivots/Cholesky, triangular solves and topk. Compilation, scalar checks, audit spectra and answer inference excluded.",
+    "closed_form": "diag F(I+F^TF)^-1 F^T, all 512 dimensions, static top-k. No Python token-selection loop; not exact A2.",
+    "block_method": "Top-4B current conditional pool; B fused regularized pivots inside pool; global joint Woodbury update. Multiple GPU operations per outer block. Checkpoint-aligned partial blocks define one nested order.",
+    "strict_control": "Require identical retained token SETS at all three budgets on first three pages before benchmark. Report sequence equality separately; CPU float64 vs GPU float32 is not presumed bitwise identical.",
+    "spectra": "All-layer K/V head-mean metrics plus last-layer V descriptor, visual tokens only; matched budgets. Diagnostic statistics cannot prove semantic tail retention."
+  }
+}

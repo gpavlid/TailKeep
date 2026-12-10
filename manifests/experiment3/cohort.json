@@ -1,0 +1,345 @@
+{
+  "visual_grid_status": "Not recorded in the original development cohort; visual_tokens are preserved without reconstructing a grid.",
+  "documents": [
+    {
+      "document_id": "pgfl0228_6",
+      "question_ids": [
+        "52151",
+        "52155",
+        "52158",
+        "52159",
+        "52186"
+      ],
+      "pixel_sha256": "e7898026342d5bac58491d6ed812d98ac59bbd8845875726906103da4cc07407",
+      "visual_tokens": 2990,
+      "image_sha256": "ee5d0f35e15128b0be80d0eccae621edf2b85e4401370411284c700d422f3cc1"
+    },
+    {
+      "document_id": "pxyk0226_24",
+      "question_ids": [
+        "60139",
+        "60141",
+        "60142",
+        "60143",
+        "60144"
+      ],
+      "pixel_sha256": "f817b3ac6d98cafdabf35524f9c6347980f4ddcf27acbd80474560c2209cfd74",
+      "visual_tokens": 3036,
+      "image_sha256": "1680b4e9b8aef3cf2d99d1dd1e7a73c08cefeeacf4724bbbb24490eb0bef8461"
+    },
+    {
+      "document_id": "pyyc0227_10",
+      "question_ids": [
+        "63304",
+        "63312",
+        "63313",
+        "63318",
+        "63325",
+        "63327",
+        "63309"
+      ],
+      "pixel_sha256": "2e3b10483a0f7335ad302b0d8deeeb679e059850e236159df3719dcdc0b00868",
+      "visual_tokens": 3015,
+      "image_sha256": "529129a6a63df6e06a0dc9d25fb1309f9a0112860e4565e9e240f2f6a8e9d5f9"
+    },
+    {
+      "document_id": "lpgn0226_23",
+      "question_ids": [
+        "43477",
+        "43484",
+        "43509",
+        "43468"
+      ],
+      "pixel_sha256": "0ff25b1452ee7a09d1de0b39b403b8ca0eaa4ffaefa235caf5329b4f57393eab",
+      "visual_tokens": 2990,
+      "image_sha256": "77557d7c22f27459439166bb483cdd76e9f9dbd593f6c1dcd9abc018c54be795"
+    },
+    {
+      "document_id": "lmcn0226_2",
+      "question_ids": [
+        "51285",
+        "51288",
+        "51289",
+        "51292",
+        "51295",
+        "51298"
+      ],
+      "pixel_sha256": "fb59a6a941a7b37f2b2a001a1c57926c0bed91e0c6e1d7c28abe722ba8e1fb69",
+      "visual_tokens": 3021,
+      "image_sha256": "234544896be616185f0951d3eb7d1125b2317641b2c6b0f95529d8ba34233303"
+    },
+    {
+      "document_id": "gmwn0226_1",
+      "question_ids": [
+        "43599",
+        "43600",
+        "43611"
+      ],
+      "pixel_sha256": "2cbaacdede79643b24aa68fe473ba30a391914d07248484a0f0c1af17c0c998a",
+      "visual_tokens": 3024,
+      "image_sha256": "0a0f84ffe01ad8cc2f68626a497533b4afe039a2cd2c0df124fbae16379c1d7c"
+    },
+    {
+      "document_id": "nfxd0227_3",
+      "question_ids": [
+        "26590",
+        "26592",
+        "26593",
+        "26594",
+        "26596",
+        "26599",
+        "26600",
+        "26602"
+      ],
+      "pixel_sha256": "98020c4c434d0de9b54cdefa41db28662e6a8d9979fd6ac48c3eb35e6c064114",
+      "visual_tokens": 3038,
+      "image_sha256": "1634e8e2ef3f5d60ff54e8bc42d0075ece271a17eb921073d0cb503d3cea19fa"
+    },
+    {
+      "document_id": "xhcc0228_3",
+      "question_ids": [
+        "59505",
+        "59509",
+        "59535",
+        "59537",
+        "59515",
+        "59538",
+        "59539",
+        "59540",
+        "59541"
+      ],
+      "pixel_sha256": "7468f382416247c07cf09556a0b72e9b263125b44c5d5a6b178e6ae80fa3a9ce",
+      "visual_tokens": 3000,
+      "image_sha256": "57e9af692f44284edb1edc7d18156a19bc83a05a9f7da162c05685cb5ec4cadc"
+    },
+    {
+      "document_id": "lzlk0226_2",
+      "question_ids": [
+        "51584",
+        "51586",
+        "51587"
+      ],
+      "pixel_sha256": "b5b6ac9c3989f2d0128d63a9dc85bf1fa3f9e5fe19497a5798225d010c500dbe",
+      "visual_tokens": 2976,
+      "image_sha256": "6984648a4165b260b5c0026d4a97bc1709959f5bb56468fee4f04890962b2cf8"
+    },
+    {
+      "document_id": "hzyg0078_1",
+      "question_ids": [
+        "19089",
+        "19093",
+        "19100",
+        "19119",
+        "19132",
+        "19135",
+        "19143"
+      ],
+      "pixel_sha256": "086827831e10169be3af661e19b082cd148ea2e8d06479c74c4744b15350f32e",
+      "visual_tokens": 3024,
+      "image_sha256": "79f5e7744684ca0549e74b5d56f2804ec3114b469a1c628d3b5287c499564e8c"
+    },
+    {
+      "document_id": "qqjw0228_8",
+      "question_ids": [
+        "52238",
+        "52239",
+        "52241",
+        "52243",
+        "52247",
+        "52248"
+      ],
+      "pixel_sha256": "7e150ebcfed8659d7dc84e73d57e1020621eb53c2045b91e3d90e089e3102c33",
+      "visual_tokens": 2976,
+      "image_sha256": "7e4b2c930f65460eafbbd25d68de2f97f296cdfce357ac74221aa141d7e06a15"
+    },
+    {
+      "document_id": "mymk0226_9",
+      "question_ids": [
+        "2210",
+        "2211",
+        "2212",
+        "2215",
+        "2216",
+        "2218"
+      ],
+      "pixel_sha256": "983cd284e25a6a158a6fc611c38b70ad745d2d293363702218dad921e2d3ee2c",
+      "visual_tokens": 3024,
+      "image_sha256": "9861e0b833ad82893ca3f066ec41972ec17af730f69ad5f690712feb2a27d168"
+    },
+    {
+      "document_id": "nlcf0227_6",
+      "question_ids": [
+        "60789",
+        "60790",
+        "60791",
+        "60792",
+        "60793"
+      ],
+      "pixel_sha256": "cf37b516194a9e704f6d7e22f424217c77caf76ba3393663569e2780aa602b84",
+      "visual_tokens": 3038,
+      "image_sha256": "f530862c2497b1132e928a4fd803ffa57c7be8626db45d75556a8ea9ad24007d"
+    },
+    {
+      "document_id": "slkk0226_1",
+      "question_ids": [
+        "51784",
+        "51785",
+        "51786",
+        "51790",
+        "51791"
+      ],
+      "pixel_sha256": "ec5abc7d2e5997f5bebe9bbf55c88a607d106685cc752d0ebd7ecf99290f8e44",
+      "visual_tokens": 2976,
+      "image_sha256": "2297a1cd12b9d7ead62c9b33afb026a6849b63d151a55bd771c22329588afc16"
+    },
+    {
+      "document_id": "rxxk0225_12",
+      "question_ids": [
+        "52459",
+        "52460",
+        "52461",
+        "52462",
+        "52463",
+        "52465",
+        "52466",
+        "52467",
+        "52468",
+        "52469"
+      ],
+      "pixel_sha256": "e152000fc7a985f3b3858c887868932bccda71c7332a99ea6a6f27c717871cae",
+      "visual_tokens": 3024,
+      "image_sha256": "12ff65e793593b02366d5ed05876ab8cdd30dd8b847af3e4a8ade0c59dd06cf5"
+    },
+    {
+      "document_id": "hnjh0227_3",
+      "question_ids": [
+        "51654",
+        "51657",
+        "51659",
+        "51661",
+        "51664"
+      ],
+      "pixel_sha256": "0b883d0dc3035a659860759f44780b35987598aec5d11740d0c195d2badc4d0e",
+      "visual_tokens": 3024,
+      "image_sha256": "ad5dce8c3de08b195d1f0065270c97bbeb1280f18be201c45d1295d4bb4f4f5d"
+    },
+    {
+      "document_id": "njhx0227_5",
+      "question_ids": [
+        "59874",
+        "59875",
+        "59876",
+        "59877"
+      ],
+      "pixel_sha256": "30ea4893dc38a1fe9e8d73e39534e054ea952d1d2f142169298f31bef21c4d1e",
+      "visual_tokens": 3038,
+      "image_sha256": "f7944e9c6c8041ed53081d93c8141a4689d430e2c98e27f371a8a576d3c7acd7"
+    },
+    {
+      "document_id": "xfjv0228_3",
+      "question_ids": [
+        "3039",
+        "3040",
+        "3041",
+        "3042",
+        "3043",
+        "3044",
+        "3045",
+        "3047"
+      ],
+      "pixel_sha256": "ef6a5de9fba73157a8387b739273de969d5087756aeddbc5a39e3ff6f7206ff1",
+      "visual_tokens": 3024,
+      "image_sha256": "7e330e866fd8f29815e9944e6e01384f9808f7980e23d2643f5f225f3310dd8d"
+    },
+    {
+      "document_id": "srvg0227_1",
+      "question_ids": [
+        "64137",
+        "64138",
+        "64139"
+      ],
+      "pixel_sha256": "b2018bbb0dc5b9526ef67152a49db04556e2bbd815baaf6d7f1d65b8969c8273",
+      "visual_tokens": 3010,
+      "image_sha256": "7a211e91f6a86966c9075d63f9cbc0112efb0e750485e271f3e54a2dfdf77d05"
+    },
+    {
+      "document_id": "kshm0227_6",
+      "question_ids": [
+        "47749",
+        "47750",
+        "47734",
+        "47737",
+        "47740",
+        "47744",
+        "47747",
+        "47748"
+      ],
+      "pixel_sha256": "cfcfc281487cdfea4213db3e72a687a5be875689e809bf379faf36049d5506c3",
+      "visual_tokens": 2976,
+      "image_sha256": "180c4d06d89a71ea593ddf89274fcf41ca07d1b219e8713f29e5895fd33d445e"
+    },
+    {
+      "document_id": "nplh0227_1",
+      "question_ids": [
+        "3546",
+        "3547"
+      ],
+      "pixel_sha256": "fba75a0848e95a31cc54d9c0042af3a6d7f21c912cfa9022b6ce15a8b815dbcb",
+      "visual_tokens": 2340,
+      "image_sha256": "5515390867250a7fc9e6f4e8e35a77987f8d3bcceed3ae2ec0d171bf9e5677d0"
+    },
+    {
+      "document_id": "jyfk0226_1",
+      "question_ids": [
+        "59979",
+        "59980"
+      ],
+      "pixel_sha256": "7ef029e67675296c86ce4e6a18783f12b05683caec5d3a56315d94734ba21c5d",
+      "visual_tokens": 3055,
+      "image_sha256": "de6a0d4303e5171abca357de33d035a936a20bd26e816a48f94e8ae340f89552"
+    },
+    {
+      "document_id": "rlvd0227_2",
+      "question_ids": [
+        "60781",
+        "60784",
+        "60785",
+        "60786",
+        "60787"
+      ],
+      "pixel_sha256": "962b2830283b8bdbbe76ceb53455b8716ffac8c9862b414d745015649c11f7de",
+      "visual_tokens": 3038,
+      "image_sha256": "f3d8244f19b1740b3f630be44f53b3b0de53e1ccf662fee1ae3ce471b66363cd"
+    },
+    {
+      "document_id": "fhwc0228_12",
+      "question_ids": [
+        "51753",
+        "51765",
+        "51768",
+        "51769",
+        "51770",
+        "51771"
+      ],
+      "pixel_sha256": "49fe93aee662e0f1ccaef1829b92b82f51f995511d39ee0deac5cb65f379f6e6",
+      "visual_tokens": 3038,
+      "image_sha256": "193e72550f5f02cceff8ad076f3b2f6d19bc38e4b28631b2dd6a072f66a9e19b"
+    },
+    {
+      "document_id": "xywk0226_2",
+      "question_ids": [
+        "60003",
+        "60004",
+        "60005",
+        "60006",
+        "60009",
+        "60010",
+        "60011"
+      ],
+      "pixel_sha256": "45fcd92600a2f9c8d8efea98da6db7f455e4c3e4a5ff1a702045f8eec02a72d1",
+      "visual_tokens": 2501,
+      "image_sha256": "6de7f53ce16dea4fc87cab7856284f30a937d23c547674c5e706f4a5cf8ebe9b"
+    }
+  ],
+  "questions": null
+}

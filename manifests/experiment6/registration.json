@@ -1,0 +1,89 @@
+{
+  "public_projection": true,
+  "note": "Reduced copy of the original registration without local paths. The original artifacts have their own hashes.",
+  "created_utc": "2026-12-10T13:52:56.677848+00:00",
+  "dataset": {
+    "config": "DocVQA",
+    "dataset": "lmms-lab-encoder/DocVQA",
+    "revision": "539088ef8a8ada01ac8e2e6d4e372586748a265e",
+    "split": "validation"
+  },
+  "specification": {
+    "attention": "eager",
+    "bootstrap_draws": 10000,
+    "cohort_seed": 20261211,
+    "documents": 100,
+    "evictions": [
+      0.5,
+      0.75,
+      0.85
+    ],
+    "max_new_tokens": 64,
+    "max_visual_tokens": 3072,
+    "min_visual_tokens_exclusive": 1500,
+    "minimum_questions_per_page": 2,
+    "model_dtype": "float32",
+    "permutations": 100000,
+    "primary": "ALL questions, question-micro EM/ANLS; B16 vs each baseline at all budgets; Holm18",
+    "prior_findings": "Equal aggregate pilot ANLS is not universal equivalence. Prior spectra were measured for A2, not B16. No matched-budget 33x-100x speedup or semantic-tail proof is presumed.",
+    "secondary": "Document-macro EM/ANLS on all documents; additional Holm36; native-correct scores descriptive only",
+    "selection": "Unused source documents from existing metadata-only candidate pool; exclude every prior screened source/question and previously exposed duplicate image content. Sort eligible pages by descending question count, then seeded SHA256; one page/source. No model-correctness filtering.",
+    "selection_repeats": 3,
+    "snap_pool": 5,
+    "snap_pooling": "avgpool",
+    "snap_scope": "image-only, common mask across heads/layers; protect observation-window visual rows inside visual budget",
+    "snap_window": 64,
+    "statistics_seed": 20261211,
+    "verify_steps": 2
+  },
+  "script_sha256": "451d90f963e8fb5f88d8e5145316a4f60d5a5808c62733f54d80b3cb112366ef",
+  "snapshot_sha256": "091b3a8a7c80e5ec0572ae0f802fee382247423f3ca6174fc34b3a0a190843b2",
+  "exclusions_sha256": "2093d27b876551c9258ca2be95d60fc737d1459bd3c8b033cf07087591ef209a",
+  "model": {
+    "name": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+    "torch": "2.15.0",
+    "transformers": "4.57.1",
+    "dtype": "torch.float32",
+    "max_visual_tokens": 3072,
+    "max_new_tokens": 64
+  },
+  "frozen_source_hashes": [
+    {
+      "logical_name": "experiment1_screen/screening.jsonl",
+      "sha256": "3b7368a5538a0538eaacadf67b81981c72937bd0089282e54c0aa8ec1fb87aa5"
+    },
+    {
+      "logical_name": "experiment2_candidates/candidates.json",
+      "sha256": "e8c86d6507824e8ce064da7ac07364add06ccd60122ce7c05e8b1d52c4bcd5e9"
+    },
+    {
+      "logical_name": "experiment2_candidates/exclusions.json",
+      "sha256": "3f7f52e085554a187cd45a9c61d2772f61646c103f1fd295ab11f4c7f18ef7bb"
+    },
+    {
+      "logical_name": "experiment2_screen/screening.jsonl",
+      "sha256": "1172a620c3fc276df6a3eecb371327da9e924aee500e581c1da944daf2d3a8a7"
+    },
+    {
+      "logical_name": "experiment3_ablation/protocol.json",
+      "sha256": "d41417c6fb37e2e7da10134d55867a3d4a0ab2657ba565c406492202884723cb"
+    },
+    {
+      "logical_name": "experiment5_gpu_full_a2/protocol.json",
+      "sha256": "18d4a96d6fce37cef4261d4c82a31b32a0b3a3798ea776700f411752b345e79a"
+    },
+    {
+      "logical_name": "source_snapshots/historical_experiment5_gpu_full_a2_executed.py",
+      "sha256": "091b3a8a7c80e5ec0572ae0f802fee382247423f3ca6174fc34b3a0a190843b2"
+    },
+    {
+      "logical_name": "historical-source/experiment3_ablation.py",
+      "sha256": "516bc35e48ab1a887fddd7aae942f741491c891d0fcc3934b60d633e057e85ac"
+    },
+    {
+      "logical_name": "historical-source/experiment4_fast_a2.py",
+      "sha256": "9d2ccf00d7f91c8b7b97778ffaab66964a06ed8f450c94f1bb0833666cf9f16b"
+    }
+  ]
+}

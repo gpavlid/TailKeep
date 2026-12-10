@@ -1,0 +1,26 @@
+{
+  "public_projection": true,
+  "note": "Reduced copy of the original record without local paths.",
+  "protocol": {
+    "evictions": [
+      0.5,
+      0.75,
+      0.85
+    ],
+    "device": "mps",
+    "source_sha256": "516bc35e48ab1a887fddd7aae942f741491c891d0fcc3934b60d633e057e85ac",
+    "cohort_sha256": "42960c14e4a4f1b8e31958036ef9319d68972a63dcb696959d297f05fa90363c",
+    "reference_protocol_sha256": "197973380e9275307c298077300c89cdc5a915fa1e21827d2a2e2b2238df3b7f",
+    "reference_results_sha256": "b5adfa76b39d2136400b0b0217c40f76b0f72a43e125f02be9fe22308a97333c",
+    "reference_performance_sha256": "63a36c9d559f649e2c7a50f55e782c14fd794296a8cfe84f09aa2746da0792b3",
+    "model": {
+      "model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "model_commit": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+      "torch": "2.15.0",
+      "transformers": "4.57.1",
+      "dtype": "torch.float32",
+      "max_visual_tokens": 3072,
+      "max_new_tokens": 64
+    }
+  }
+}

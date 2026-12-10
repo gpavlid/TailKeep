@@ -1,0 +1,8 @@
+"""Settings used in the paper."""
+MODEL = "Qwen/Qwen2.5-VL-7B-Instruct"
+REVISION = "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+PROMPT = "\nAnswer with the shortest answer supported by the document. Output only the answer."
+DATASET = "lmms-lab-encoder/DocVQA"
+DATASET_CONFIG = "DocVQA"
+DATASET_SPLIT = "validation"
+DATASET_REVISION = "539088ef8a8ada01ac8e2e6d4e372586748a265e"

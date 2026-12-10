@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tailkeep"
+version = "0.1.0"
+description = "Query-agnostic visual KV-cache token selection: TailKeep research implementation"
+license = {file = "LICENSE"}
+requires-python = ">=3.12"
+dependencies = ["torch==2.15.0", "torchvision==0.29.2", "transformers==4.57.1", "numpy", "Pillow"]
+
+[project.optional-dependencies]
+data = ["datasets==3.6.0"]
+figures = ["matplotlib"]
+
+[project.scripts]
+tailkeep = "tailkeep.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,3 @@
+# Preserve exact bytes of frozen manifests and reference results.
+manifests/** -text
+results/** -text

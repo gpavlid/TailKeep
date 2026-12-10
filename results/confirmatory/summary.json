@@ -1,0 +1,145 @@
+[
+  {
+    "anls_all": 0.9418394301985156,
+    "anls_native_correct_descriptive": 1.0,
+    "condition": "native",
+    "documents": 100,
+    "em_all": 0.902229845626072,
+    "em_native_correct_descriptive": 1.0,
+    "hit_limits": 0,
+    "native_correct_questions": 526,
+    "questions": 583
+  },
+  {
+    "anls_all": 0.9072219782270777,
+    "anls_native_correct_descriptive": 0.9602451453203318,
+    "condition": "block_B16_evict0.5",
+    "documents": 100,
+    "em_all": 0.8301886792452831,
+    "em_native_correct_descriptive": 0.9125475285171103,
+    "hit_limits": 0,
+    "native_correct_questions": 526,
+    "questions": 583
+  },
+  {
+    "anls_all": 0.8118478854424432,
+    "anls_native_correct_descriptive": 0.8515795000984557,
+    "condition": "block_B16_evict0.75",
+    "documents": 100,
+    "em_all": 0.6775300171526587,
+    "em_native_correct_descriptive": 0.7338403041825095,
+    "hit_limits": 0,
+    "native_correct_questions": 526,
+    "questions": 583
+  },
+  {
+    "anls_all": 0.6801600651676555,
+    "anls_native_correct_descriptive": 0.7145998131678374,
+    "condition": "block_B16_evict0.85",
+    "documents": 100,
+    "em_all": 0.5060034305317325,
+    "em_native_correct_descriptive": 0.5551330798479087,
+    "hit_limits": 0,
+    "native_correct_questions": 526,
+    "questions": 583
+  },
+  {
+    "anls_all": 0.8842478837134131,
+    "anls_native_correct_descriptive": 0.9307755016596404,
+    "condition": "end_attention_evict0.5",
+    "documents": 100,
+    "em_all": 0.8181818181818182,
+    "em_native_correct_descriptive": 0.8992395437262357,
+    "hit_limits": 0,
+    "native_correct_questions": 526,
+    "questions": 583
+  },
+  {
+    "anls_all": 0.6873867538064393,
+    "anls_native_correct_descriptive": 0.7213777448878451,
+    "condition": "end_attention_evict0.75",
+    "documents": 100,
+    "em_all": 0.5900514579759862,
+    "em_native_correct_descriptive": 0.6425855513307985,
+    "hit_limits": 2,
+    "native_correct_questions": 526,
+    "questions": 583
+  },
+  {
+    "anls_all": 0.49341917564104243,
+    "anls_native_correct_descriptive": 0.5183637507963722,
+    "condition": "end_attention_evict0.85",
+    "documents": 100,
+    "em_all": 0.38250428816466553,
+    "em_native_correct_descriptive": 0.42015209125475284,
+    "hit_limits": 0,
+    "native_correct_questions": 526,
+    "questions": 583
+  },
+  {
+    "anls_all": 0.7945052119389968,
+    "anls_native_correct_descriptive": 0.8375136142722315,
+    "condition": "energy_evict0.5",
+    "documents": 100,
+    "em_all": 0.7135506003430532,
+    "em_native_correct_descriptive": 0.7756653992395437,
+    "hit_limits": 0,
+    "native_correct_questions": 526,
+    "questions": 583
+  },
+  {
+    "anls_all": 0.5609681657067244,
+    "anls_native_correct_descriptive": 0.5916109723516361,
+    "condition": "energy_evict0.75",
+    "documents": 100,
+    "em_all": 0.44939965694682676,
+    "em_native_correct_descriptive": 0.48859315589353614,
+    "hit_limits": 1,
+    "native_correct_questions": 526,
+    "questions": 583
+  },
+  {
+    "anls_all": 0.40864296095429936,
+    "anls_native_correct_descriptive": 0.4336094991002216,
+    "condition": "energy_evict0.85",
+    "documents": 100,
+    "em_all": 0.2915951972555746,
+    "em_native_correct_descriptive": 0.31749049429657794,
+    "hit_limits": 0,
+    "native_correct_questions": 526,
+    "questions": 583
+  },
+  {
+    "anls_all": 0.8078235230862444,
+    "anls_native_correct_descriptive": 0.8494837173521133,
+    "condition": "snapkv_style_image_w64_avg5_evict0.5",
+    "documents": 100,
+    "em_all": 0.7392795883361921,
+    "em_native_correct_descriptive": 0.8098859315589354,
+    "hit_limits": 0,
+    "native_correct_questions": 526,
+    "questions": 583
+  },
+  {
+    "anls_all": 0.5924769575086536,
+    "anls_native_correct_descriptive": 0.6153911747335485,
+    "condition": "snapkv_style_image_w64_avg5_evict0.75",
+    "documents": 100,
+    "em_all": 0.5008576329331046,
+    "em_native_correct_descriptive": 0.5418250950570342,
+    "hit_limits": 0,
+    "native_correct_questions": 526,
+    "questions": 583
+  },
+  {
+    "anls_all": 0.3948706696654151,
+    "anls_native_correct_descriptive": 0.41070576694214833,
+    "condition": "snapkv_style_image_w64_avg5_evict0.85",
+    "documents": 100,
+    "em_all": 0.3018867924528302,
+    "em_native_correct_descriptive": 0.3269961977186312,
+    "hit_limits": 1,
+    "native_correct_questions": 526,
+    "questions": 583
+  }
+]
